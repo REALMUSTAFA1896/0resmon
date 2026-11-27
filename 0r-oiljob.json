@@ -1,8 +1,9 @@
 {
-  "version": "1.1.1",
+  "version": "1.1.2",
   "download": "",
   "changelog": [
-    "Fixed: leaving the crane with F could place the player inside a nearby prop, so the camera ended up inside the object",
-    "Fixed: after leaving the crane the player now lands on clear ground next to the exit point and the camera faces forward"
+    "Fixed: the tug and job vehicles started with low fuel on servers using LegacyFuel, cdn-fuel, ps-fuel, qs-fuelstations, okokGasStation and similar fuel scripts; job vehicles now start with a full tank",
+    "Fixed: onPlayerDropped on the client was registered with AddEventHandler and blocked as not safe for net, so held items were not cleaned up when a player left; it now uses RegisterNetEvent",
+    "Added: fuel support for qs-fuelstations, lc_fuel, x-fuel, Renewed-Fuel and ox_fuel"
   ]
 }
