@@ -1,7 +1,14 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "download": "",
   "changelog": [
-    "First release of Nail Shop V2"
+    "Nail model definitions reduced from 3,081 to 819: helps servers where other maps broke because of the game's model limit",
+    "Payment now combines cash and bank when neither covers the price alone",
+    "With Config.Drying.smudge on, a customer who leaves the dryer early gets her money back (Config.Drying.refund)",
+    "With custom art fully disabled the nail file is disabled too, so no custom picture can be saved through it",
+    "Config.CustomArt.slots is now 10 at most",
+    "Fixed: money taken from the salon account was lost when the payout to the player failed",
+    "Fixed: the technician's commission was lost when the payout failed, it now goes to the salon account",
+    "Update: delete the old 0r-nailshopv2 folder, install the new one, restart the whole server and clear the client cache"
   ]
 }

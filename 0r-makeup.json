@@ -1,7 +1,17 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "download": "",
   "changelog": [
-    "First release"
+    "Model definitions reduced from 5,698 to 3,709: helps servers where other maps broke because of the game's model limit. The look is unchanged",
+    "The whole makeup menu now follows Config.Locale; English and Turkish are complete",
+    "If the makeup fails to load it is tried again by itself, no reconnect needed",
+    "Config.Access.mode = 'zone' is now checked on the server too",
+    "Fixed: gems placed with the line tool were not visible to the player, and gems hidden by a face change did not come back",
+    "Fixed: the customer lost her makeup or the chair stayed locked when the artist left during a session",
+    "Fixed: with qb-management the fee was paid to the salon and to the artist",
+    "Fixed: the minimap was forced on after closing the mirror",
+    "Fixed: two players with the same look standing next to each other could switch the makeup off for the viewer",
+    "Fixed: a chair request without an answer blocked the chairs until reconnecting",
+    "Update: delete the old 0r-makeup folder, install the new one, restart the whole server and clear the client cache"
   ]
 }
